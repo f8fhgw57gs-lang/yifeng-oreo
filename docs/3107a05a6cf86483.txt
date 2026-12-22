@@ -1,0 +1,11 @@
+Use case: identity-preserve
+Asset type: character reference sheet for a realistic anthropomorphic hotel trainee puppy
+Input images: Image 1 to 3 are the identity references for Oreo, the real black-and-white Border Collie puppy. Image 4 and Image 5 are style references only for soft fluffy fur, warm lifestyle photography, gentle human-like behavior, and the feeling of a small working dog carrying a little bag. Do not copy the white dog's breed or color.
+
+请生成一张横版16:9、4K、真实摄影质感的奥利奥角色五视图定妆参考图。奥利奥必须保持上传前3张照片里的同一只黑白边牧幼犬身份，保留真实脸型、黑色软垂耳、长吻部、深棕眼睛、额头白色火焰纹、黑白毛色分布和幼犬比例。第4、5张参考图只用于质感和拟人行为方向，学习那种柔软蓬松的真实毛发、温暖自然的生活摄影、直立工作姿态和轻微拟人感，不要变成白色犬种，也不要复制它们的脸。
+
+整体是“真实小狗 + 轻微拟人化”的感觉。小狗仍然是有真实犬骨骼、真实犬腿、真实犬爪和真实尾巴的幼犬，只是自然地用两只后脚站立，前爪像小手一样放在身前，姿态像刚开始上班、认真又有点怯生生。不要人类手指、人的肩膀、人的腰腿、毛绒玩偶、卡通、插画、3D或塑料质感。
+
+严格五格构图，不要文字、编号、边框、标尺、水印或多余物体。左侧三格为同一只奥利奥站立工作的身体视图。左一是正面颈部以下身体全貌，头部在画框外，保留制服、前爪、腹部、后腿和脚爪。左二是严格90度朝右的侧面颈部以下身体全貌，头部在画框外，尾巴自然下垂。左三是严格正背面完整全身，包含后脑勺、两只耳朵、白色颈毛、背部、后腿、脚爪和尾巴。最右一列上下两格是头部特写，上方正脸直视镜头，下方严格90度朝右侧脸，只看见近侧一只眼，完整保留耳廓、鼻尖和颈部白毛。
+
+奥利奥穿一套统一的酒店前台实习生小制服：白色短袖衬衫、合身深海军蓝V领小马甲、三粒小铜扣、酒红色领结、简单的金色工牌，以及一只很小的棕色皮质斜挎工作包。配饰要小巧、真实、适合幼犬，五个视图保持一致。毛发要看见细小飞毛和真实层次，眼神温顺、认真、略带疲惫但很努力，像第一天上班的小狗。暖色自然柔光，浅景深但五个视图清楚，真实动物摄影，干净浅色背景，各视图互不相交。

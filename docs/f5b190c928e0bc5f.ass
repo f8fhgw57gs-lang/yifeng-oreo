@@ -1,0 +1,27 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,PingFang SC,72,&H00F6FDFF,&H00FFFFFF,&H11201713,&H7A090909,-1,0,0,0,100,100,1,0,1,4,2,2,60,60,297,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.76,0:00:02.76,Main,,0,0,0,,{\fad(35,55)}你就是今天来轮岗的小奥？
+Dialogue: 0,0:00:03.84,0:00:05.84,Main,,0,0,0,,{\fad(35,55)}主管好，我会努力的！
+Dialogue: 0,0:00:06.44,0:00:07.84,Main,,0,0,0,,{\fad(35,55)}先把这些送到前台
+Dialogue: 0,0:00:07.92,0:00:09.12,Main,,0,0,0,,{\fad(35,55)}千万别弄错。
+Dialogue: 0,0:00:09.92,0:00:12.00,Main,,0,0,0,,{\fad(35,55)}小奥，你够得着前台吗？
+Dialogue: 0,0:00:13.08,0:00:14.96,Main,,0,0,0,,{\fad(35,55)}够得着……我能行。
+Dialogue: 0,0:00:18.32,0:00:20.44,Main,,0,0,0,,{\fad(35,55)}哎？小奥，人呢？
+Dialogue: 0,0:00:24.76,0:00:26.36,Main,,0,0,0,,{\fad(35,55)}在、在这儿呢……
+Dialogue: 0,0:00:26.56,0:00:28.16,Main,,0,0,0,,{\fad(35,55)}咱们酒店柜台
+Dialogue: 0,0:00:28.20,0:00:29.88,Main,,0,0,0,,{\fad(35,55)}是不是有点高呀？
+Dialogue: 0,0:00:32.00,0:00:33.16,Main,,0,0,0,,{\fad(35,55)}专门给你找的
+Dialogue: 0,0:00:33.20,0:00:34.48,Main,,0,0,0,,{\fad(35,55)}踩上去试试。
+Dialogue: 0,0:00:39.20,0:00:41.08,Main,,0,0,0,,{\fad(35,55)}您好，欢迎光临！
